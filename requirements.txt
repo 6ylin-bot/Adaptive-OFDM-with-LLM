@@ -1,0 +1,8 @@
+# Adaptive OFDM (Python) —— 运行依赖
+numpy>=1.24        # OFDM 信号处理内核（纯 numpy，无需 scipy）
+PySide6>=6.5       # GUI（Phase 4，Qt 直接绘图，无需 matplotlib）
+uhd>=4.0           # USRP 驱动（Phase 2；Windows 上还需单独安装 UHD 运行时 uhd.dll）
+
+# 可选 / 说明
+# requests>=2.28   # 仅 LLM 控制器 ofdm_llm_controller_adaptive_v5.py 需要（原项目已有）
+# pytest>=7.0      # 可选：测试也可用 tests/run_all.py（零依赖）
